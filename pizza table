@@ -1,0 +1,30 @@
+create table 
+CREATE TABLE customerpizzaorder (
+PizzaOrderID BIGSERIAL NOT NULL PRIMARY KEY,
+CustomerID INT,
+PizzaOrderTimestamp TIMESTAMP DEFAULT NOW(),
+SpecialNotes VARCHAR(500),
+FOREIGN KEY (CustomerID) REFERENCES Customer(CustomerID));
+
+
+Ln/nb 
+CREATE TABLE diet_plan (food_name VARCHAR(20), calories INT, food_group INT);
+
+create table to store encryption keys 
+
+Create a table named Cipher_keys to store encryption keys for the data center model. The table should have the following data:
+Automatically generated integer primary key (id)
+The name of the key up to a length of 32 (required, name)
+Multi-line text field for the key (cipher_key)
+
+CREATE TABLE Cipher_keys (id BIGSERIAL primary key, name varchar(32) not null, cipher_key text);
+
+
+
+Create a table named uc_donutcustomers represented in the following Physical Schema by using the CREATE TABLE command.
+Set the CustomerAddress column to required and the CustomerPhone default value to 555-555-5555.
+
+CREATE TABLE uc_donutcustomers (
+CustomerID BIGSERIAL NOT NULL PRIMARY KEY,
+CustomerAddress TEXT NOT NULL,
+CustomerPhone VARCHAR(30) DEFAULT '555-555
